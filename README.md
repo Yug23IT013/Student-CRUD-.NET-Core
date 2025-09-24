@@ -198,20 +198,6 @@ StudentInfoWebApp/
 └── StudentInfoWebApp.csproj      # Project file
 ```
 
-## 📸 Screenshots
-
-### Home Page
-*Landing page with navigation to student management features*
-
-### Student List View
-*Complete list of all students with action buttons for each record*
-
-### Create/Edit Student Form
-*User-friendly form with validation for adding or editing student information*
-
-### Student Details View
-*Detailed view of individual student information*
-
 ## 🔧 Configuration
 
 ### Application Settings
